@@ -1,7 +1,29 @@
+/* styles.css */
+/* Reset some default browser styles */
 body {
-    background-color: rgb(248, 223, 186);
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #caa2f8;
+color:#252525;
+line-height: 1.6;
+text-align: center;
+padding: 40px;
+}
+/* Heading style */
+h1 {
+color: #5109d6;
+font-size: 2.5rem;
+margin-bottom: 20px;
+}
+/* Paragraph style */
+p {
+font-size: 1.2rem;
+color: #555;
+max-width: 600px;
+margin: 0 auto;
+background: #e2e2e2;
+padding: 15px;
+border-radius: 10px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-h1 {
-    color: rgb(102, 50, 150);
-}
